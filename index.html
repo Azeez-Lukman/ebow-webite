@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>E-bow Global</title>
+    <style>
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX();
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="bg-[#0A0A0A] w-full text-white sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto p-5 text-base font-normal">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-2">
+                    <div class="h-[50px] w-[50px] bg-[#3A80F6] rounded-md ">
+                        <img class="h-[50px] cursor-pointer" src="./image/e-bow logo.png" alt="">
+                    </div>
+                    <div>
+                        <p class="leading-5 font-semibold cursor-pointer">
+                            E-Bow <span class="text-[#CAA304]">Global</span> <span class="text-sm text-[#5795E3]">
+                                <br>Computer Academy</span>
+                        </p>
+                    </div>
+                </div>
+                <nav class=" ">
+                    <ul class="lg:flex hidden justify-center text-[#969DA9] gap-4 cursor-pointer font-semibold">
+                        <li class="hover:text-[#3A80F6] text-white duration-500 ease-in-out">Home</li>
+                        <li class="hover:text-[#FBFBFB] duration-500 ease-in-out">Courses</li>
+                        <li class="hover:text-[#FBFBFB] duration-500 ease-in-out">Review</li>
+                        <li class="hover:text-[#FBFBFB] duration-500 ease-in-out">Verify</li>
+                    </ul>
+                </nav>
+                <div class="lg:flex hidden items-center gap-3 cursor-pointer">
+                    <p>Log in</p>
+                    <button class="py-2 px-5 bg-[#3A80F6] rounded-md cursor-pointer">Get Started</button>
+                </div>
+                <!-- harmburger -->
+                <button id="menu-btn" class=" flex flex-col justify-between w-8 h-6 lg:hidden">
+                    <span class="block h-1 w-full bg-white rounded transition-all"></span>
+                    <span class="block h-1 w-full bg-white rounded transition-all"></span>
+                    <span class="block h-1 w-full bg-white rounded transition-all"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- official nysc  -->
+    <div class="bg-[#051C13] backdrop-blur-md w-full sticky top-20 z-50">
+        <div class="max-w-5xl mx-auto p-5">
+            <div class="flex  justify-center items-center gap-3 text-white">
+                <div class="flex items-center gap-1">
+                    <img class="h-[50px]" src="./image/NYSC image.png" alt="">
+                    <svg class="h-[50px]" xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+                        <g fill="#5CBD96">
+                            <path fill-rule="evenodd"
+                                d="M42.356 29.901L39.38 32.88l-2.29 2.29a2.954 2.954 0 1 1-4.138-4.216l6.806-6.555q.165-.158.34-.299a8 8 0 0 1 2.26 5.802m15.37 21.518l-1.36 1.855A7.9 7.9 0 0 1 50 56.5l-1.113 1.113a6.44 6.44 0 0 1-8.678.394L39 57l-.702.702a7.846 7.846 0 0 1-11.096 0l-7.53-7.53A4 4 0 0 0 16.843 49H4V27h12.343a4 4 0 0 0 2.829-1.172l3.485-3.485A8 8 0 0 1 28.314 20h4.372c.877 0 1.739.144 2.554.419l-6.45 6.212A8.954 8.954 0 1 0 41.33 39.41l.418-.417l15.91 12.374l.067.051"
+                                clip-rule="evenodd" />
+                            <path
+                                d="M63.657 27H76v22H59.5l-18-14l-2.29 2.29a5.954 5.954 0 1 1-8.34-8.498l6.806-6.555A8 8 0 0 1 43.226 20h8.46a8 8 0 0 1 5.657 2.343l3.485 3.485A4 4 0 0 0 63.657 27" />
+                        </g>
+                    </svg>
+                </div>
+                <div class="flex items-center gap-2 ">
+                    <p class="font-bold text-xl">Official NYSC SAED Skills Partner</p>
+                    <button
+                        class="py-1 px-3 rounded-2xl border-1 border-[#67D9AD] text-[#67D9AD] font-semibold shadow-sm shadow-[#67D9AD] ">Verified
+                        Partner</button>
+                    <button class="py-1 px-3 rounded-md border-1 border-white hidden lg:flex">View Courses</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- hero -->
+    <section class="bg-[#0A070D] w-full">
+        <div class="max-w-5xl mx-auto py-8 px-[50px]">
+            <div class=" text-white">
+                <div class="flex flex-col items-center">
+                    <p class="font-semibold lg:text-5xl lg:w-[80%] w-full text-center">Master In-Demand Tech Skills at
+                        <span class="text-[#F9B706]">Nigeria’s Leading Tech Academy.</span>
+                    </p>
+                    <p class="my-4 lg:w-[80%] w-full lg:text-[25px] text-base text-[#969DA9] text-center">Join Nigeria's
+                        premier
+                        CPN-accredited Tech Academy. Hands-on training in Web Development,
+                        Data Science, AI, and Cybersecurity with guaranteed internship placement.</p>
+                </div>
+                <div class="flex justify-center items-center gap-3">
+                    <button
+                        class="px-6 py-3 bg-[#3A80F6] rounded-lg text-lg font-semibold hover:scale-105 duration-500">Explore
+                        Courses</button>
+                    <button
+                        class="flex items-center gap-2 py-2 px-6 rounded-md hover:border-1 border-gray-400 text-lg font-semibold duration-500 hover:scale-105">Enroll
+                        Now
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12">
+                            <path fill="#ffffff"
+                                d="M1.5 6a.75.75 0 0 1 .75-.75h5.94L6.22 3.28a.75.75 0 0 1 1.06-1.06l3.25 3.25a.75.75 0 0 1 0 1.06L7.28 9.78a.75.75 0 0 1-1.06-1.06l1.97-1.97H2.25A.75.75 0 0 1 1.5 6" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- boxes -->
+    <section class="w-full bg-[#0A070D]">
+        <div class="max-w-5xl mx-auto py-8 px-[50px]">
+            <div class="grid lg:grid-cols-4 sm:grid-cols-2 items-center gap-4">
+                <!-- box 1 -->
+                <div class="bg-[#17191F] rounded-lg p-5 text-white  duration-500 hover:scale-105">
+                    <div class="flex flex-col items-center gap-2">
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <g fill="#2C61B6">
+                                    <path
+                                        d="M12.447 2.106a1 1 0 0 0-.894 0L5.905 4.93l.377.11l.034.011L12 6.946l5.68-1.894l.393-.133zM5 10V6.748l.7.206l1.3.433V10a1 1 0 1 1-2 0m3-1c0-.424.066-.833.188-1.216l3.496 1.165a1 1 0 0 0 .632 0l3.496-1.165A4 4 0 1 1 8 9" />
+                                    <path
+                                        d="M14.3 13.277a1 1 0 0 1 .884-.27C17.38 13.42 19 15.489 19 17.65v2.15c0 1.23-1.031 2.143-2.2 2.143H7.2c-1.168 0-2.2-.914-2.2-2.143v-2.15c0-2.141 1.59-4.19 3.752-4.629a1 1 0 0 1 .892.26l2.35 2.26z" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold">5,000+</p>
+                            <p class="text-[#7BA2CF] font-semibold">GRADUATES</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- box 2 -->
+                <div class="bg-[#17191F] rounded-lg p-5 text-white duration-500 hover:scale-105">
+                    <div class="flex flex-col items-center gap-2">
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21">
+                                <path fill="none" stroke="#5CBD96" stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 10.5h2l2.5-6l2 12l3-9l2.095 6l1.405-3h2" stroke-width="1" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold">98+%</p>
+                            <p class="text-[#5CBD96] font-semibold">SUCCESS RATE</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- box 3 -->
+                <div class="bg-[#17191F] rounded-lg p-5 text-white duration-500 hover:scale-105">
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="py-2 px-3 bg-[#17191F] border-1 rounded-lg">
+                            <img class="h-[50px]" src="./image/CPN.png" alt="">
+                        </div>
+                        <div>
+                            <p class="text-[#CDAC42] font-semibold">CPN ACCREDITED</p>
+                        </div>
+                    </div>
+                </div> <!-- box 4 -->
+                <div class="bg-[#17191F] rounded-lg p-5 text-white duration-500 hover:scale-105">
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="py-2 px-3 bg-[#17191F] border-1 rounded-lg">
+                            <img class="h-[50px]" src="./image/NYSC saed partner.png" alt="">
+                        </div>
+                        <div>
+                            <p class="text-[#5CBD96] font-semibold">NYSC SAED PARTNER</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- accredited courses -->
+    <section class="w-full bg-[#0A070D]">
+        <div class="max-w-5xl mx-auto py-8 px-[50px] text-white">
+            <div class="flex items-center justify-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path fill="#3A80F6" fill-rule="evenodd"
+                        d="M7.25 5.461v1.42l-1.694.138a2.61 2.61 0 0 0-2.367 2.184q-.062.387-.114.775a.3.3 0 0 0 .169.308l.077.036c5.429 2.57 11.93 2.57 17.358 0l.077-.036a.3.3 0 0 0 .168-.308a27 27 0 0 0-.113-.775a2.61 2.61 0 0 0-2.367-2.184l-1.694-.137v-1.42a1.75 1.75 0 0 0-1.49-1.731l-1.22-.183a13.8 13.8 0 0 0-4.08 0l-1.22.183a1.75 1.75 0 0 0-1.49 1.73m6.567-.43a12.3 12.3 0 0 0-3.634 0l-1.22.183a.25.25 0 0 0-.213.247v1.315a57 57 0 0 1 6.5 0V5.461a.25.25 0 0 0-.213-.247z"
+                        clip-rule="evenodd" />
+                    <path fill="#3A80F6"
+                        d="M21.118 12.07a.2.2 0 0 0-.282-.17c-5.571 2.467-12.101 2.467-17.672 0a.2.2 0 0 0-.282.17a27 27 0 0 0 .307 5.727a2.61 2.61 0 0 0 2.367 2.185l1.872.15c3.043.246 6.1.246 9.144 0l1.872-.15a2.61 2.61 0 0 0 2.367-2.185c.306-1.895.41-3.815.307-5.726" />
+                </svg>
+                <p class=" my-3 text-[#969DA9] font-semibold">CAREER OUTCOMES</p>
+            </div>
+            <div class="flex flex-col justify-center items-center gap-3">
+                <p class="w-full text-4xl font-semibold text-center">Our Alumni Build Careers At <span
+                        class="text-[#5499F8] ">Top Companies</span></p>
+                <p class="lg:w-[80%] w-full text-center text-[#969DA9]">E-Bow graduates are hired by leading global and
+                    Nigerian tech companies — proof that our training delivers real-world results.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Animation slides -->
+    <section class="w-full bg-[#0A070D]">
+        <div class="overflow-hidden py-8 px-5">
+            <div class=" flex items-center gap-3 animate-[scroll_25s_linear_infinite] ">
+                <div class="p-5 rounded-md bg-[#17191F]">
+                    <img class="h-10 " src="./image/google ebow.png " alt="">
+                </div>
+                <div class="p-5 rounded-md bg-[#17191F] hover:scale-110 transition duration-300">
+                    <img class="h-10" src="./image/amazon-ebow.png " alt="">
+                </div>
+                <div class="p-5 rounded-md bg-[#17191F]">
+                    <img class="h-10" src="./image/IBM ebow.png" alt="">
+                </div>
+                <div class="p-5 rounded-md bg-[#17191F]">
+                    <img class="h-10" src="./image/pwc ebow.png" alt="">
+                </div>
+                <div class="p-5 rounded-md bg-[#17191F]">
+                    <img class="h-10" src="./image/paystack ebow.png" alt="">
+                </div>
+                <div class="p-5 rounded-md bg-[#17191F]">
+                    <img class="h-10" src="./image/MONIEPOINT ebow.png" alt="">
+                </div>
+                <div class="p-5 rounded-md bg-[#17191F]">
+                    <img class="h-10" src="./image/cowrywise-ebow.svg" alt="">
+                </div>
+                <div class="p-5 rounded-md bg-[#17191F]">
+                    <img class="h-10" src="./image/ACCESS ebow.webp" alt="">
+                </div>
+                <div class="p-5 rounded-md bg-[#17191F]">
+                    <img class="h-10" src="./image/glovo ebow.png" alt="">
+                </div>
+            </div>
+            <!-- duplicate -->
+            <div class="py-2">
+                <div class="flex items-center gap-3 animate-[scroll_25s_linear_infinite] ">
+                    <div class="p-5 rounded-md bg-[#17191F] ">
+                        <img class="h-10 " src="./image/google ebow.png " alt="">
+                    </div>
+                    <div class="p-5 rounded-md bg-[#17191F] hover:scale-110 transition duration-300">
+                        <img class="h-10" src="./image/amazon-ebow.png " alt="">
+                    </div>
+                    <div class="p-5 rounded-md bg-[#17191F]">
+                        <img class="h-10" src="./image/IBM ebow.png" alt="">
+                    </div>
+                    <div class="p-5 rounded-md bg-[#17191F]">
+                        <img class="h-10" src="./image/pwc ebow.png" alt="">
+                    </div>
+                    <div class="p-5 rounded-md bg-[#17191F]">
+                        <img class="h-10" src="./image/paystack ebow.png" alt="">
+                    </div>
+                    <div class="p-5 rounded-md bg-[#17191F]">
+                        <img class="h-10" src="./image/MONIEPOINT ebow.png" alt="">
+                    </div>
+                    <div class="p-5 rounded-md bg-[#17191F]">
+                        <img class="h-10" src="./image/cowrywise-ebow.svg" alt="">
+                    </div>
+                    <div class="p-5 rounded-md bg-[#17191F]">
+                        <img class="h-10" src="./image/ACCESS ebow.webp" alt="">
+                    </div>
+                    <div class="p-5 rounded-md bg-[#17191F]">
+                        <img class="h-10" src="./image/glovo ebow.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--  -->
+    <section class="w-full bg-[#0A070D]">
+        <div class="flex justify-center items-center gap-3 text-[#686E7C] text-base py-5 px-[50px]">
+            <div class="flex items-center gap-2">
+                <div>
+                    <img src="" alt="">
+                </div>
+                <p><span class="text-lg font-semibold text-white">50+</span> hiring partners</p>
+            </div>
+            <div class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path fill="#3A80F6"
+                        d="M22 9V7h-1V5h-1V4h-1V3h-2V2h-2V1H9v1H7v1H5v1H4v1H3v2H2v2H1v7h1v1h1v2h1v1h1v1h2v1h2v1h6v-1h2v-1h2v-1h1v-1h1v-2h1v-2h1V9zm-1 1v4h-3v-4zm-5-6h1v1h2v2h1v1h-3V5h-1zm-2 14v2h-1v1h-2v-1h-1v-2H9v-2h6v2zm2-8v4H8v-4zM9 6h1V4h1V3h2v1h1v2h1v2H9zM4 7h1V5h2V4h1v1H7v3H4zm-1 7v-4h3v4zm2 5v-2H4v-1h3v3h1v1H7v-1zm14-2v2h-2v1h-1v-1h1v-3h3v1z" />
+                </svg>
+                <p>Alumni in <span class="text-lg font-semibold text-white">12+ countries</span></p>
+            </div>
+            <div class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21">
+                    <path fill="none" stroke="#5CBD96" stroke-linecap="round" stroke-linejoin="round"
+                        d="M3 10.5h2l2.5-6l2 12l3-9l2.095 6l1.405-3h2" stroke-width="1" />
+                </svg>
+                <p><span class="text-[#34D399] text-lg font-semibold">3x average salary increase </span>after training
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- === Premium Education === -->
+    <section class="w-full bg-[#0A070D]">
+        <div class="max-w-5xl mx-auto py-8 px-[50px] text-white">
+            <div class="flex flex-col items-center gap-3">
+                <p class="text-[#2C61B6] text-lg font-semibold">Premium Education</p>
+                <p class="text-4xl font-semibold ">Our Learning <span class="text-[#5499F8]">Programs</span>
+                </p>
+                <p class="text-[#969DA9] text-lg">Master high-income skills with our industry-led curriculum. Select a
+                    category below to explore available courses.</p>
+            </div>
+        </div>
+    </section>
+    <!-- === courses offered === -->
+    <section class="w-full bg-[#0A070D] overflow-hidden">
+        <div class="max-w-5xl mx-auto py-8 px-[50px] text-[#686E7C] font-semibold">
+            <div class="grid lg:grid-cols-6 items-center justify-center gap-2 cursor-pointer">
+                <div class="flex items-center gap-2 bg-[#3A80F6] text-white font-semibold px-6 py-1 rounded-xl">
+                    <svg class="h-[30px]" xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56">
+                        <path fill="#ffffff"
+                            d="M7.715 49.574h40.57c4.899 0 7.36-2.437 7.36-7.265V13.69c0-4.828-2.461-7.265-7.36-7.265H7.715C2.84 6.426.355 8.84.355 13.69v28.62c0 4.851 2.485 7.265 7.36 7.265M4.129 13.88c0-2.438 1.312-3.68 3.656-3.68h10.336v9.657H4.129Zm17.531 5.977V10.2h12.586v9.657Zm16.125 0V10.2h10.43c2.32 0 3.656 1.242 3.656 3.68v5.977ZM21.825 32.84v-9.68H34.41v9.68Zm15.96 0v-9.68h14.086v9.68Zm-19.664-9.68v9.68H4.129v-9.68ZM48.215 45.8h-10.43v-9.655h14.086v5.976c0 2.438-1.336 3.68-3.656 3.68m-40.43 0c-2.344 0-3.656-1.241-3.656-3.679v-5.977H18.12v9.657Zm13.875-9.655h12.586V45.8H21.66Z" />
+                    </svg>
+                    <p>All Courses</p>
+                </div>
+                <div class="flex items-center gap-1">
+                    <svg class="hover" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path fill="#3A80F6"
+                            d="M3 3h18a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m1 2v14h16V5zm16 7l-3.535 3.536l-1.415-1.415L17.172 12L15.05 9.879l1.415-1.415zM6.828 12l2.122 2.121l-1.414 1.415L4 12l3.536-3.536L8.95 9.88zm4.416 5H9.116l3.64-10h2.128z" />
+                    </svg>
+                    <p class="hover:text-white transition ease-in-out duration-300">Core Tech</p>
+                </div>
+                <div class="flex items-center gap-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <g fill="none">
+                            <path d="M22 3H2v14h20z" />
+                            <path stroke="#3A80F6" stroke-linecap="square" stroke-width="2" d="M4 21h16M2 3h20v14H2z" />
+                            <path stroke="#3A80F6" stroke-linecap="square" stroke-width="2"
+                                d="m9 13l2.77-6h.46L15 13m-4.5-2.083h3" />
+                        </g>
+                    </svg>
+                    <p class="hover:text-white transition ease-in-out duration-300">Ai Automation</p>
+                </div>
+                <div class="flex items-center gap-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path fill="#3A80F6"
+                            d="m12.89 3l1.96.4L11.11 21l-1.96-.4zm6.7 9L16 8.41V5.58L22.42 12L16 18.41v-2.83zM1.58 12L8 5.58v2.83L4.41 12L8 15.58v2.83z" />
+                    </svg>
+                    <p class="hover:text-white transition ease-in-out duration-300">Development</p>
+                </div>
+                <div class="flex items-center gap-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+                        <path fill="#3A80F6"
+                            d="M2 10a8 8 0 0 1 9.875-7.78a.5.5 0 0 1 .231.846a2.001 2.001 0 0 0 .955 3.386A.56.56 0 0 1 13.5 7a2 2 0 0 0 3.503 1.32a.5.5 0 0 1 .868.24q.128.702.129 1.44a8 8 0 1 1-16 0m5-2a1 1 0 1 0-2 0a1 1 0 0 0 2 0m3 3a1 1 0 1 0 0-2a1 1 0 0 0 0 2m3 3a1 1 0 1 0-2 0a1 1 0 0 0 2 0m-6 0a1 1 0 1 0 0-2a1 1 0 0 0 0 2" />
+                    </svg>
+                    <p class="hover:text-white transition ease-in-out duration-300">Creative</p>
+                </div>
+                <div class="flex items-center gap-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path fill="#3A80F6" fill-rule="evenodd"
+                            d="M7.25 5.461v1.42l-1.694.138a2.61 2.61 0 0 0-2.367 2.184q-.062.387-.114.775a.3.3 0 0 0 .169.308l.077.036c5.429 2.57 11.93 2.57 17.358 0l.077-.036a.3.3 0 0 0 .168-.308a27 27 0 0 0-.113-.775a2.61 2.61 0 0 0-2.367-2.184l-1.694-.137v-1.42a1.75 1.75 0 0 0-1.49-1.731l-1.22-.183a13.8 13.8 0 0 0-4.08 0l-1.22.183a1.75 1.75 0 0 0-1.49 1.73m6.567-.43a12.3 12.3 0 0 0-3.634 0l-1.22.183a.25.25 0 0 0-.213.247v1.315a57 57 0 0 1 6.5 0V5.461a.25.25 0 0 0-.213-.247z"
+                            clip-rule="evenodd" />
+                        <path fill="#3A80F6"
+                            d="M21.118 12.07a.2.2 0 0 0-.282-.17c-5.571 2.467-12.101 2.467-17.672 0a.2.2 0 0 0-.282.17a27 27 0 0 0 .307 5.727a2.61 2.61 0 0 0 2.367 2.185l1.872.15c3.043.246 6.1.246 9.144 0l1.872-.15a2.61 2.61 0 0 0 2.367-2.185c.306-1.895.41-3.815.307-5.726" />
+                    </svg>
+                    <p class="hover:text-white transition ease-in-out duration-300">Business</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- === card containers === -->
+    <section class="w-full bg-[#0A0A0A]">
+        <div class="max-w-5xl mx-auto py-8 px-[50px] text-white">
+            <!-- ===general container -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-center gap-6">
+                <!-- === container one === -->
+                <div class="bg-[#040404] rounded-lg border-gray-500 cursor-pointer ">
+                    <div class=" transition-transform duration-300  ">
+                        <div class=" ">
+                            <img class="w-full h-60 object-cover rounded-t-lg hover:brightness-110 "
+                                src="./image/971.jpg" alt="">
+                            <button class="flex items-center gap-2 ">
+                                <img src="" alt="">
+                            </button>
+                            <p class="absolute top-3 font-semibold text-white">Core Tech</p>
+                        </div>
+                        <!-- content -->
+                        <div class="flex flex-col gap-3 p-5">
+                            <div>
+                                <h2 class="pt-3 font-bold  text-xl hover:text-[#2C61B6]">Generative AI Specialist</h2>
+                                <p class="text-base text-[#969DA9] mt-2 ">Master ChatGPT, Claude, Gemini & build
+                                    AI-powered applications.</p>
+                            </div>
+                            <div>
+                                <p class="text-base text-[#969DA9] mb-2">Learning Mode</p>
+                                <select class="w-full rounded-lg bg-[#1f2937] p-2  focus:ring-2 focus:ring-blue-500"
+                                    name="" id="">
+                                    <option class="" value="">Physical class</option>
+                                    <option value="">Online class</option>
+                                    <option value="">Private class</option>
+                                    <option value="">Recorded class</option>
+                                </select>
+                            </div>
+                            <div>
+                                <p class="text-xs text-[#969DA9]">Total Investment</p>
+                                <h2 class="font-bold  text-xl">₦90,000</h2>
+                            </div>
+                            <div class="flex justify-center items-center">
+                                <button
+                                    class="px-8 py-2 rounded-lg border-1 border-gray-500 text-lg font-semibold">Enroll
+                                    in Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === container two === -->
+                <div class="bg-[#040404] rounded-lg border-gray-500 cursor-pointer ">
+                    <div class=" transition-transform duration-300  ">
+                        <div class=" ">
+                            <img class="w-full h-60 object-cover rounded-t-lg hover:brightness-110 "
+                                src="./image/971.jpg" alt="">
+                            <button class="flex items-center gap-2 ">
+                                <img src="" alt="">
+                            </button>
+                            <p class="absolute top-3 font-semibold text-white">Core Tech</p>
+                        </div>
+                        <!-- content -->
+                        <div class="flex flex-col gap-3 p-5">
+                            <div>
+                                <h2 class="pt-3 font-bold  text-xl hover:text-[#2C61B6]">Generative AI Specialist</h2>
+                                <p class="text-base text-[#969DA9] mt-2 ">Master ChatGPT, Claude, Gemini & build
+                                    AI-powered applications.</p>
+                            </div>
+                            <div>
+                                <p class="text-base text-[#969DA9] mb-2">Learning Mode</p>
+                                <select class="w-full rounded-lg bg-[#1f2937] p-2  focus:ring-2 focus:ring-blue-500"
+                                    name="" id="">
+                                    <option class="" value="">Physical class</option>
+                                    <option value="">Online class</option>
+                                    <option value="">Private class</option>
+                                    <option value="">Recorded class</option>
+                                </select>
+                            </div>
+                            <div>
+                                <p class="text-xs text-[#969DA9]">Total Investment</p>
+                                <h2 class="font-bold  text-xl">₦90,000</h2>
+                            </div>
+                            <div class="flex justify-center items-center">
+                                <button
+                                    class="px-8 py-2 rounded-lg border-1 border-gray-500 text-lg font-semibold">Enroll
+                                    in Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === container 3 === -->
+                <div class="bg-[#040404] rounded-lg border-gray-500 cursor-pointer ">
+                    <div class=" transition-transform duration-300  ">
+                        <div class=" ">
+                            <img class="w-full h-60 object-cover rounded-t-lg hover:brightness-110 "
+                                src="./image/971.jpg" alt="">
+                            <button class="flex items-center gap-2 ">
+                                <img src="" alt="">
+                            </button>
+                            <p class="absolute top-3 font-semibold text-white">Core Tech</p>
+                        </div>
+                        <!-- content -->
+                        <div class="flex flex-col gap-3 p-5">
+                            <div>
+                                <h2 class="pt-3 font-bold  text-xl hover:text-[#2C61B6]">Generative AI Specialist</h2>
+                                <p class="text-base text-[#969DA9] mt-2 ">Master ChatGPT, Claude, Gemini & build
+                                    AI-powered applications.</p>
+                            </div>
+                            <div>
+                                <p class="text-base text-[#969DA9] mb-2">Learning Mode</p>
+                                <select class="w-full rounded-lg bg-[#1f2937] p-2  focus:ring-2 focus:ring-blue-500"
+                                    name="" id="">
+                                    <option class="" value="">Physical class</option>
+                                    <option value="">Online class</option>
+                                    <option value="">Private class</option>
+                                    <option value="">Recorded class</option>
+                                </select>
+                            </div>
+                            <div>
+                                <p class="text-xs text-[#969DA9]">Total Investment</p>
+                                <h2 class="font-bold  text-xl">₦90,000</h2>
+                            </div>
+                            <div class="flex justify-center items-center">
+                                <button
+                                    class="px-8 py-2 rounded-lg border-1 border-gray-500 text-lg font-semibold">Enroll
+                                    in Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === card 4 === -->
+                <div class="bg-[#040404] rounded-lg border-gray-500 cursor-pointer ">
+                    <div class=" transition-transform duration-300  ">
+                        <div class=" ">
+                            <img class="w-full h-60 object-cover rounded-t-lg hover:brightness-110 "
+                                src="./image/971.jpg" alt="">
+                            <button class="flex items-center gap-2 ">
+                                <img src="" alt="">
+                            </button>
+                            <p class="absolute top-3 font-semibold text-white">Core Tech</p>
+                        </div>
+                        <!-- content -->
+                        <div class="flex flex-col gap-3 p-5">
+                            <div>
+                                <h2 class="pt-3 font-bold  text-xl hover:text-[#2C61B6]">Generative AI Specialist</h2>
+                                <p class="text-base text-[#969DA9] mt-2 ">Master ChatGPT, Claude, Gemini & build
+                                    AI-powered applications.</p>
+                            </div>
+                            <div>
+                                <p class="text-base text-[#969DA9] mb-2">Learning Mode</p>
+                                <select class="w-full rounded-lg bg-[#1f2937] p-2  focus:ring-2 focus:ring-blue-500"
+                                    name="" id="">
+                                    <option class="" value="">Physical class</option>
+                                    <option value="">Online class</option>
+                                    <option value="">Private class</option>
+                                    <option value="">Recorded class</option>
+                                </select>
+                            </div>
+                            <div>
+                                <p class="text-xs text-[#969DA9]">Total Investment</p>
+                                <h2 class="font-bold  text-xl">₦90,000</h2>
+                            </div>
+                            <div class="flex justify-center items-center">
+                                <button
+                                    class="px-8 py-2 rounded-lg border-1 border-gray-500 text-lg font-semibold">Enroll
+                                    in Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === card 5 === -->
+                <div class="bg-[#040404] rounded-lg border-gray-500 cursor-pointer ">
+                    <div class=" transition-transform duration-300  ">
+                        <div class=" ">
+                            <img class="w-full h-60 object-cover rounded-t-lg hover:brightness-110 "
+                                src="./image/971.jpg" alt="">
+                            <button class="flex items-center gap-2 ">
+                                <img src="" alt="">
+                            </button>
+                            <p class="absolute top-3 font-semibold text-white">Core Tech</p>
+                        </div>
+                        <!-- content -->
+                        <div class="flex flex-col gap-3 p-5">
+                            <div>
+                                <h2 class="pt-3 font-bold  text-xl hover:text-[#2C61B6]">Generative AI Specialist</h2>
+                                <p class="text-base text-[#969DA9] mt-2 ">Master ChatGPT, Claude, Gemini & build
+                                    AI-powered applications.</p>
+                            </div>
+                            <div>
+                                <p class="text-base text-[#969DA9] mb-2">Learning Mode</p>
+                                <select class="w-full rounded-lg bg-[#1f2937] p-2  focus:ring-2 focus:ring-blue-500"
+                                    name="" id="">
+                                    <option class="" value="">Physical class</option>
+                                    <option value="">Online class</option>
+                                    <option value="">Private class</option>
+                                    <option value="">Recorded class</option>
+                                </select>
+                            </div>
+                            <div>
+                                <p class="text-xs text-[#969DA9]">Total Investment</p>
+                                <h2 class="font-bold  text-xl">₦90,000</h2>
+                            </div>
+                            <div class="flex justify-center items-center">
+                                <button
+                                    class="px-8 py-2 rounded-lg border-1 border-gray-500 text-lg font-semibold">Enroll
+                                    in Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === card 6 === -->
+                <div class="bg-[#040404] rounded-lg border-gray-500 cursor-pointer ">
+                    <div class=" transition-transform duration-300  ">
+                        <div class=" ">
+                            <img class="w-full h-60 object-cover rounded-t-lg hover:brightness-110 "
+                                src="./image/971.jpg" alt="">
+                            <button class="flex items-center gap-2 ">
+                                <img src="" alt="">
+                            </button>
+                            <p class="absolute top-3 font-semibold text-white">Core Tech</p>
+                        </div>
+                        <!-- content -->
+                        <div class="flex flex-col gap-3 p-5">
+                            <div>
+                                <h2 class="pt-3 font-bold  text-xl hover:text-[#2C61B6]">Generative AI Specialist</h2>
+                                <p class="text-base text-[#969DA9] mt-2 ">Master ChatGPT, Claude, Gemini & build
+                                    AI-powered applications.</p>
+                            </div>
+                            <div>
+                                <p class="text-base text-[#969DA9] mb-2">Learning Mode</p>
+                                <select class="w-full rounded-lg bg-[#1f2937] p-2  focus:ring-2 focus:ring-blue-500"
+                                    name="" id="">
+                                    <option class="" value="">Physical class</option>
+                                    <option value="">Online class</option>
+                                    <option value="">Private class</option>
+                                    <option value="">Recorded class</option>
+                                </select>
+                            </div>
+                            <div>
+                                <p class="text-xs text-[#969DA9]">Total Investment</p>
+                                <h2 class="font-bold  text-xl">₦90,000</h2>
+                            </div>
+                            <div class="flex justify-center items-center">
+                                <button
+                                    class="px-8 py-2 rounded-lg border-1 border-gray-500 text-lg font-semibold">Enroll
+                                    in Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === card 7 === -->
+                <div class="bg-[#040404] rounded-lg border-gray-500 cursor-pointer ">
+                    <div class=" transition-transform duration-300  ">
+                        <div class=" ">
+                            <img class="w-full h-60 object-cover rounded-t-lg hover:brightness-110 "
+                                src="./image/971.jpg" alt="">
+                            <button class="flex items-center gap-2 ">
+                                <img src="" alt="">
+                            </button>
+                            <p class="absolute top-3 font-semibold text-white">Core Tech</p>
+                        </div>
+                        <!-- content -->
+                        <div class="flex flex-col gap-3 p-5">
+                            <div>
+                                <h2 class="pt-3 font-bold  text-xl hover:text-[#2C61B6]">Generative AI Specialist</h2>
+                                <p class="text-base text-[#969DA9] mt-2 ">Master ChatGPT, Claude, Gemini & build
+                                    AI-powered applications.</p>
+                            </div>
+                            <div>
+                                <p class="text-base text-[#969DA9] mb-2">Learning Mode</p>
+                                <select class="w-full rounded-lg bg-[#1f2937] p-2  focus:ring-2 focus:ring-blue-500"
+                                    name="" id="">
+                                    <option class="" value="">Physical class</option>
+                                    <option value="">Online class</option>
+                                    <option value="">Private class</option>
+                                    <option value="">Recorded class</option>
+                                </select>
+                            </div>
+                            <div>
+                                <p class="text-xs text-[#969DA9]">Total Investment</p>
+                                <h2 class="font-bold  text-xl">₦90,000</h2>
+                            </div>
+                            <div class="flex justify-center items-center">
+                                <button
+                                    class="px-8 py-2 rounded-lg border-1 border-gray-500 text-lg font-semibold">Enroll
+                                    in Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === card 8 === -->
+                <div class="bg-[#040404] rounded-lg border-gray-500 cursor-pointer ">
+                    <div class=" transition-transform duration-300  ">
+                        <div class=" ">
+                            <img class="w-full h-60 object-cover rounded-t-lg hover:brightness-110 "
+                                src="./image/971.jpg" alt="">
+                            <button class="flex items-center gap-2 ">
+                                <img src="" alt="">
+                            </button>
+                            <p class="absolute top-3 font-semibold text-white">Core Tech</p>
+                        </div>
+                        <!-- content -->
+                        <div class="flex flex-col gap-3 p-5">
+                            <div>
+                                <h2 class="pt-3 font-bold  text-xl hover:text-[#2C61B6]">Generative AI Specialist</h2>
+                                <p class="text-base text-[#969DA9] mt-2 ">Master ChatGPT, Claude, Gemini & build
+                                    AI-powered applications.</p>
+                            </div>
+                            <div>
+                                <p class="text-base text-[#969DA9] mb-2">Learning Mode</p>
+                                <select class="w-full rounded-lg bg-[#1f2937] p-2  focus:ring-2 focus:ring-blue-500"
+                                    name="" id="">
+                                    <option class="" value="">Physical class</option>
+                                    <option value="">Online class</option>
+                                    <option value="">Private class</option>
+                                    <option value="">Recorded class</option>
+                                </select>
+                            </div>
+                            <div>
+                                <p class="text-xs text-[#969DA9]">Total Investment</p>
+                                <h2 class="font-bold  text-xl">₦90,000</h2>
+                            </div>
+                            <div class="flex justify-center items-center">
+                                <button
+                                    class="px-8 py-2 rounded-lg border-1 border-gray-500 text-lg font-semibold">Enroll
+                                    in Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- === success stories ===  -->
+    <section class="w-full bg-[#0A0A0A]">
+        <div class="max-w-5xl mx-auto py-8 px-[50px] text-white">
+            <div class="flex flex-col items-center gap-3">
+                <h2 class="text-[#2C61B6] text-lg font-semibold">Success Stories</h2>
+                <h2 class="text-4xl font-semibold">Student <span class="text-[#CDAC42]">Reviews</span></h2>
+                <p class="text-[#969DA9] text-lg text-center w-full">Hear from our alumni who have transformed their
+                    careers through our practical tech programs.</p>
+            </div>
+            <!-- grid container -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 py-5 gap-4 items-center cursor-pointer">
+                <!-- === Data Anatlyst === -->
+                <div
+                    class="bg-[#0C0C0C] rounded-lg border-gray-500 borer-1 p-5 shadow-sm shadow-gray-500 hover:shadow-sm hover:shadow-[#2C61B6]">
+                    <div class="flex flex-col gap-3">
+                        <div class="flex justify-between items-center gap-3">
+                            <div class="flex items-center gap-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="#4d4c49"
+                                    d="M9 5a2 2 0 0 1 2 2v6c0 3.13-1.65 5.193-4.757 5.97a1 1 0 1 1-.486-1.94C7.984 16.473 9 15.203 9 13v-1H6a2 2 0 0 1-1.995-1.85L4 10V7a2 2 0 0 1 2-2zm9 0a2 2 0 0 1 2 2v6c0 3.13-1.65 5.193-4.757 5.97a1 1 0 1 1-.486-1.94C16.984 16.473 18 15.203 18 13v-1h-3a2 2 0 0 1-1.995-1.85L13 10V7a2 2 0 0 1 2-2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-[#969DA9] text-base my-3 ">"The Data Science course was intense but
+                                totally worth it. The instructors broke down complex machine learning algorithms
+                                into understandable bits. I now work as a Data Analyst!"</p>
+                        </div>
+                        <div class="border-b border-gray-500 w-ful "></div>
+                        <div class="flex items-center gap-2">
+                            <div class="h-10 w-10 rounded-3xl bg-[#5967F2] flex justify-center items-center">
+                                <p class="font-bold">OA</p>
+                            </div>
+                            <div>
+                                <h2 class="text-base font-semibold ">Oluwasuen A.</h2>
+                                <p class="text-xs text-[#2C61B6]">Data Analyst</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === SIWES === -->
+                <div
+                    class="bg-[#0C0C0C] rounded-lg border-gray-500 borer-1 p-5 shadow-sm shadow-gray-500 hover:shadow-sm hover:shadow-[#2C61B6]">
+                    <div class="flex flex-col gap-3">
+                        <div class="flex justify-between items-center gap-3">
+                            <div class="flex items-center gap-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="#4d4c49"
+                                    d="M9 5a2 2 0 0 1 2 2v6c0 3.13-1.65 5.193-4.757 5.97a1 1 0 1 1-.486-1.94C7.984 16.473 9 15.203 9 13v-1H6a2 2 0 0 1-1.995-1.85L4 10V7a2 2 0 0 1 2-2zm9 0a2 2 0 0 1 2 2v6c0 3.13-1.65 5.193-4.757 5.97a1 1 0 1 1-.486-1.94C16.984 16.473 18 15.203 18 13v-1h-3a2 2 0 0 1-1.995-1.85L13 10V7a2 2 0 0 1 2-2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-[#969DA9] text-base my-3 ">"I did my SIWES here and learned Full Stack
+                                Development. The curriculum is perfectly aligned with industry standards. Highly
+                                recommend E-Bow Global for any serious tech enthusiast."</p>
+                        </div>
+                        <div class="border-b border-gray-500 w-ful "></div>
+                        <div class="flex items-center gap-2">
+                            <div class="h-10 w-10 rounded-3xl bg-[#0EA485] flex justify-center items-center">
+                                <p class="font-bold">CE</p>
+                            </div>
+                            <div>
+                                <h2 class="text-base font-semibold ">Chidera E.</h2>
+                                <p class="text-xs text-[#2C61B6]">Software Engineer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- === UI/UX === -->
+                <div
+                    class="bg-[#0C0C0C] rounded-lg border-gray-500 borer-1 p-5 duration-500 transition-all ease-in-out shadow-sm shadow-gray-500 hover:shadow-sm hover:shadow-[#2C61B6]">
+                    <div class="flex flex-col gap-3">
+                        <div class="flex justify-between items-center gap-3">
+                            <div class="flex items-center gap-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path fill="#fff900"
+                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                </svg>
+
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="#4d4c49"
+                                    d="M9 5a2 2 0 0 1 2 2v6c0 3.13-1.65 5.193-4.757 5.97a1 1 0 1 1-.486-1.94C7.984 16.473 9 15.203 9 13v-1H6a2 2 0 0 1-1.995-1.85L4 10V7a2 2 0 0 1 2-2zm9 0a2 2 0 0 1 2 2v6c0 3.13-1.65 5.193-4.757 5.97a1 1 0 1 1-.486-1.94C16.984 16.473 18 15.203 18 13v-1h-3a2 2 0 0 1-1.995-1.85L13 10V7a2 2 0 0 1 2-2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-[#969DA9] text-base  my-3 ">"The UI/UX design class was an eye-opener. Moving
+                                from a non-tech background, the step-by-step guidance utilizing Figma helped me land my
+                                first freelance gig before I even graduated."</p>
+                        </div>
+                        <div class="border-b border-gray-500 w-ful "></div>
+                        <div class="flex items-center gap-2">
+                            <div class="h-10 w-10 rounded-3xl bg-[#E8451F] flex justify-center items-center">
+                                <p class="font-bold">FM</p>
+                            </div>
+                            <div>
+                                <h2 class="text-base font-semibold ">Fatimah M.</h2>
+                                <p class="text-xs text-[#2C61B6]">Product Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- === FOOTER == -->
+    <footer class="bg-[#02050B] ">
+        <div class="max-w-5xl mx-auto py-8 px-[50px] text-[#969DA9] text-base">
+            <!-- general footer div -->
+            <div class="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 justify-center gap-4">
+                <!-- div one  -->
+                <div class="flex flex-col gap-2">
+                    <div class="flex items-center gap-2">
+                        <div class="h-[30px] w-[30px] bg-[#3A80F6] rounded-md ">
+                            <img class="h-[30px] cursor-pointer" src="./image/e-bow logo.png" alt="">
+                        </div>
+                        <div>
+                            <p class="text-lg font-semibold text-white">E-Bow <span
+                                    class="text-[#CAA304] ">Global</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="">Empowering the next generation of tech leaders through practical,
+                            industry-aligned
+                            education in Ibadan.</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="h-[30px] w-[30px] rounded-2xl bg-black hover:bg-[#3A80F6] flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="#9BA2AE"
+                                    d="M9.198 21.5h4v-8.01h3.604l.396-3.98h-4V7.5a1 1 0 0 1 1-1h3v-4h-3a5 5 0 0 0-5 5v2.01h-2l-.396 3.98h2.396z" />
+                            </svg>
+                        </div>
+                        <div
+                            class="h-[30px] w-[30px] rounded-2xl bg-black hover:bg-[#f63a6c]  flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <g fill="none" stroke="#9BA2AE" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2">
+                                    <path d="M4 8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" />
+                                    <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0-6 0m7.5-4.5v.01" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div
+                            class="h-[30px] w-[30px] rounded-2xl bg-black hover:brightness-200 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14">
+                                <g fill="none">
+                                    <g clip-path="url(#SVGG1Ot4cAD)">
+                                        <path fill="#9BA2AE"
+                                            d="M11.025.656h2.147L8.482 6.03L14 13.344H9.68L6.294 8.909l-3.87 4.435H.275l5.016-5.75L0 .657h4.43L7.486 4.71zm-.755 11.4h1.19L3.78 1.877H2.504z" />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="SVGG1Ot4cAD">
+                                            <path fill="#3A80F6" d="M0 0h14v14H0z" />
+                                        </clipPath>
+                                    </defs>
+                                </g>
+                            </svg>
+                        </div>
+                        <div
+                            class="h-[30px] w-[30px] rounded-2xl bg-black hover:bg-[#3A80F6] flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                                <path fill="#9BA2AE"
+                                    d="M6 6h2.767v1.418h.04C9.192 6.727 10.134 6 11.539 6C14.46 6 15 7.818 15 10.183V15h-2.885v-4.27c0-1.018-.021-2.329-1.5-2.329c-1.502 0-1.732 1.109-1.732 2.255V15H6zM1 6h3v9H1zm3-2.5a1.5 1.5 0 1 1-3.001-.001A1.5 1.5 0 0 1 4 3.5" />
+                            </svg>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- quick links -->
+                <div>
+                    <h2 class="text-white font-bold text-lg">Quick Links</h2>
+                    <ul class="flex flex-col gap-2 mt-3 ">
+                        <li class="cursor-pointer hover:text-[#3A80F6]">Home</li>
+                        <li class="cursor-pointer hover:text-[#3A80F6]">All Courses</li>
+                        <li class="cursor-pointer hover:text-[#3A80F6]">Verify Certificate</li>
+                        <li class="cursor-pointer hover:text-[#3A80F6]">Student Portal</li>
+                    </ul>
+                </div>
+                <!-- contact us -->
+                <div>
+                    <h2 class="text-white font-bold text-lg">Contact Us</h2>
+                    <div class="flex flex-col gap-2 mt-2">
+                        <div class="flex items-center gap-2">
+                            <img src="" alt="">
+                            <p>
+                                Gbenga Cole Shopping Complex, Beside GoldsMine Filling Station, New Eleyele Road, Tobi
+                                Bus
+                                Stop, Ibadan.</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <img src="" alt="">
+                            <p>+234 808 373 1116</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <img src="" alt="">
+                            <p>info@ebowglobal.com.ng</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Newsletter -->
+                <div>
+                    <h2 class="text-white font-bold text-lg">Newsletter</h2>
+                    <p>Subscribe to get the latest tech news and course discounts.</p>
+                    <div>
+                        <input type="text">
+                        <img src="" alt="">
+                        <img src="" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-between items-center my-5 text-base">
+                <div>
+                    <p>© 2026 E-Bow Global Computer Academy. All rights reserved.</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <p>Privacy Policy</p>
+                    <p>Terms of Service</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
